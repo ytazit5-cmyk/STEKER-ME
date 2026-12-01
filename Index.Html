@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STICKER_ME | ALFY STUDIO - تحميل تطبيق ملصقات واتساب</title>
+  <meta name="description" content="تطبيق STICKER_ME من تطوير ALFY STUDIO - حمّل التطبيق مجاناً للأندرويد لإنشاء وإضافة أجمل حزم ملصقات واتساب بضغطة زر.">
+  <meta name="author" content="ALFY STUDIO">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', system-ui, sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0%, #090d16 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 16px;
+      text-align: center;
+    }
+
+    /* قسم الشركة في الأعلى */
+    .studio-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .studio-name {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #38bdf8;
+      text-transform: uppercase;
+    }
+
+    /* بطاقة التطبيق الرئيسية */
+    .app-card {
+      background: rgba(30, 41, 59, 0.75);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      border-radius: 24px;
+      padding: 36px 24px;
+      max-width: 430px;
+      width: 100%;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+      margin: 24px 0;
+    }
+
+    /* شعار التطبيق */
+    .app-logo {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 18px;
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
+      border-radius: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(34, 197, 94, 0.35);
+    }
+
+    .app-title {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .app-desc {
+      color: #cbd5e1;
+      font-size: 1rem;
+      line-height: 1.75;
+      margin-bottom: 28px;
+    }
+
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background: linear-gradient(90deg, #22c55e 0%, #16a34a 100%);
+      color: #042f14;
+      font-weight: 800;
+      font-size: 1.15rem;
+      padding: 15px 24px;
+      border-radius: 14px;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(34, 197, 94, 0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(34, 197, 94, 0.45);
+    }
+
+    .meta-info {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 20px;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    footer {
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. اسم وشعار الشركة ALFY STUDIO -->
+  <header class="studio-header">
+    <svg width="76" height="76" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- الإطار الخارجي مع لمسة الزاوية الحادة -->
+      <path d="M22 18 H98 C102 18 104 20 104 24 V96 C104 100 102 102 98 102 H24 C20 102 18 100 18 96 V66 L12 60 L18 52 L13 45 L18 38 V24 C18 20 20 18 22 18 Z" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+      <!-- الشريط العلوي -->
+      <rect x="42" y="10" width="36" height="4" rx="2" fill="#22c55e"/>
+      <!-- حرف Y و A المتداخلين -->
+      <path d="M28 32 L45 32 L54 52 L63 32 L76 32 L64 62 L74 90 H34 L45 64 L28 32 Z" stroke="#f8fafc" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- فتحة حرف A الداخلية -->
+      <path d="M54 58 L48 78 H60 L54 58 Z" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round"/>
+      <line x1="50" y1="70" x2="58" y2="70" stroke="#38bdf8" stroke-width="2.5"/>
+      <!-- الخطوط الجانبية المائلة يميناً -->
+      <path d="M68 54 L92 32 L86 46 L71 60" stroke="#22c55e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="studio-name">ALFY STUDIO</div>
+  </header>
+
+  <!-- 2. شعار واسم التطبيق STICKER_ME -->
+  <main class="app-card">
+    <div class="app-logo">
+      <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15.5 3H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V8.5L15.5 3Z"/>
+        <path d="M15 3v6h6"/>
+        <circle cx="9.5" cy="12.5" r="1" fill="#ffffff"/>
+        <circle cx="14.5" cy="12.5" r="1" fill="#ffffff"/>
+        <path d="M9 16c1.5 1.5 4.5 1.5 6 0"/>
+      </svg>
+    </div>
+
+    <h1 class="app-title">STICKER_ME</h1>
+    <p class="app-desc">
+      تطبيق أندرويد خفيف وسريع من تطوير <strong>ALFY STUDIO</strong> لإضافة ومشاركة أجمل حزم الملصقات على واتساب بضغطة زر واحدة.
+    </p>
+
+    <a href="STICKER_ME.apk" class="download-btn" download>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="7 10 12 15 17 10"/>
+        <line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+      <span>تحميل التطبيق (APK)</span>
+    </a>
+
+    <div class="meta-info">
+      <span>الإصدار 1.0</span>
+      <span>•</span>
+      <span>Android</span>
+      <span>•</span>
+      <span>مجاني 100%</span>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 ALFY STUDIO — جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
